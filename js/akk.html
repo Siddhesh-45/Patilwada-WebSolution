@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Animation</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+
+        .quote-container {
+            text-align: center;
+            font-size: 1.5rem;
+            max-width: 80%;
+            opacity: 0;
+            /* Initially hidden */
+            transform: translateY(50px);
+            /* Start from below */
+            animation: slideIn 3s ease-out forwards;
+            /* Apply the animation */
+        }
+
+        @keyframes slideIn {
+            0% {
+                opacity: 0;
+                transform: translateY(50px);
+                /* Start below */
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+                /* End at normal position */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="quote-container">
+        "If you are ignoring somebody then he will try to speak with you from anywhere"</div>
+
+</body>
+
+</html>

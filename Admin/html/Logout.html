@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logout | Admin | Hotel Patilwada...</title>
+  <link rel="shortcut icon" type="image/png" href="../assets/images/logos/logo.png" />
+
+  <!-- <link rel="shortcut icon" type="image/png" href="../assets/images/logos/logo.ico" /> -->
+  <link rel="stylesheet" href="../assets/css/styles.min.css" />
+</head>
+
+<body>
+  <!--  Body Wrapper -->
+  <div class="page-wrapper" id="main-wrapper" data-layout="vertical" data-navbarbg="skin6" data-sidebartype="full"
+    data-sidebar-position="fixed" data-header-position="fixed">
+
+    <!--  Main wrapper -->
+    <div class="body-wrapper">
+      <div class="container-fluid">
+        <div class="card">
+          <div class="card-body">
+            <h3>Logged Out</h3>
+            <br>
+            <div class="alert alert-success" role="alert">
+              <h5 class="card-title fw-semibold mb-4">Logout Sucessful...
+                <p>Please wait for <span id="idTimer">5</span> Secs. We are redirecting you to Login Page...<br>
+                <h5>or</h5><br><a href="index.html">Click here</a> to go on Login Page.</p>
+            </div>
+            </h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../assets/libs/jquery/dist/jquery.min.js"></script>
+  <script src="../assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/js/sidebarmenu.js"></script>
+  <script src="../assets/js/app.min.js"></script>
+  <script src="../assets/libs/simplebar/dist/simplebar.js"></script>
+
+  <script>
+    setInterval(logout, 5000);
+
+    function logout() {
+      location.replace('./index.html');
+    }
+  </script>
+</body>
+
+</html>

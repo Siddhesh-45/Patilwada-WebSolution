@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Cake Template" />
+  <meta name="keywords" content="Cake, unica, creative, html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Home | Hotel Patilwada...</title>
+  <link rel="icon" href="./img/logo.png" type="image/png">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Css Styles -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css" />
+  <link rel="stylesheet" href="css/flaticon.css" type="text/css" />
+  <link rel="stylesheet" href="css/barfiller.css" type="text/css" />
+  <link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
+  <link rel="stylesheet" href="css/font-awesome.min.css" type="text/css" />
+  <link rel="stylesheet" href="css/elegant-icons.css" type="text/css" />
+  <link rel="stylesheet" href="css/nice-select.css" type="text/css" />
+  <link rel="stylesheet" href="css/owl.carousel.min.css" type="text/css" />
+  <link rel="stylesheet" href="css/slicknav.min.css" type="text/css" />
+  <link rel="stylesheet" href="css/style.css" type="text/css" />
+  <link rel="stylesheet" href="css/btn.css" type="text/css" />
+
+  <style>
+    .aHrefLink {
+      color: #f40097;
+    }
+
+    .aHrefLink:hover {
+      color: #111111;
+    }
+
+    .aHrefLink:visited {
+      color: #f40097;
+    }
+
+    .aHrefLink:visited:hover {
+      color: #111111;
+    }
+
+    .icon_star {
+      margin-right: 1px;
+    }
+  </style>
+</head>
+
+<body onload="DisplayRating();DisplayTotal()">
+  <!-- Page Preloder -->
+  <div id="preloder">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Offcanvas Menu Begin -->
+  <div class="offcanvas-menu-overlay"></div>
+  <div class="offcanvas-menu-wrapper">
+    <div class="offcanvas__cart">
+      <div class="offcanvas__cart__links">
+        <a href="#" class="search-switch"><img src="img/icon/search.png" alt="" /></a>
+        <!-- <a href="#"><img src="img/icon/heart.png" alt="" /></a> -->
+      </div>
+      <div class="offcanvas__cart__item">
+        <a href="#"><img src="img/icon/cart.png" alt="" /> <span>0</span></a>
+        <div class="cart__price">Cart: <span id="cartTotal1">&#x20B9 </span></div>
+      </div>
+    </div>
+    <div class="offcanvas__logo">
+      <a href="./index.html"><img src="img/logo.png" alt="" /></a>
+    </div>
+    <div id="mobile-menu-wrap"></div>
+    <div class="offcanvas__option">
+      <ul>
+        <!-- <li>
+          USD <span class="arrow_carrot-down"></span>
+          <ul>
+            <li>EUR</li>
+            <li>USD</li>
+          </ul>
+        </li>
+        <li>
+          ENG <span class="arrow_carrot-down"></span>
+          <ul>
+            <li>Spanish</li>
+            <li>ENG</li>
+          </ul>
+        </li> -->
+
+      </ul>
+    </div>
+  </div>
+  <!-- Offcanvas Menu End -->
+
+  <!-- Header Section Begin -->
+  <header class="header">
+    <div class="header__top">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="header__top__inner">
+              <div class="header__top__left">
+                <ul>
+                  <!-- <li>
+                    USD <span class="arrow_carrot-down"></span>
+                    <ul>
+                      <li>EUR</li>
+                      <li>USD</li>
+                    </ul>
+                  </li>
+                  <li>
+                    ENG <span class="arrow_carrot-down"></span>
+                    <ul>
+                      <li>Spanish</li>
+                      <li>ENG</li>
+                    </ul>
+                  </li> -->
+
+                </ul>
+              </div>
+              <div class="header__logo">
+                <a href="./index.html"><img src="img/logo.png" alt="" /></a>
+              </div>
+              <div class="header__top__right">
+                <div class="header__top__right__links">
+                  <a href="#" class="search-switch"><img src="img/icon/search.png" alt="" /></a>
+                  <!-- <a href="#"><img src="img/icon/heart.png" alt="" /></a> -->
+                </div>
+                <div class="header__top__right__cart">
+                  <a href="./shoping-cart.html"><img src="img/icon/cart.png" alt="" /> <span>0</span></a>
+                  <div class="cart__price">Cart: <span id="cartTotal">&#x20B9 </span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="canvas__open"><i class="fa fa-bars"></i></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <nav class="header__menu mobile-menu">
+            <ul>
+              <li class="active"><a href="./index.html">Home</a></li>
+              <li><a href="./about.html">About</a></li>
+              <li><a href="./shop.html">Shop</a></li>
+              <li>
+                <a href="./shoping-cart.html">Orders</a>
+
+              </li>
+              <li><a href="./Feedback.html">Feedback</a></li>
+              <li><a href="./contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Header Section End -->
+
+  <!-- Hero Section Begin -->
+  <section class="hero">
+    <div class="hero__slider owl-carousel">
+      <div class="hero__item set-bg" data-setbg="img/hero/hero-1.jpg">
+        <div class="container">
+          <div class="row d-flex justify-content-center">
+            <div class="col-lg-8">
+              <div class="hero__text">
+                <h2>Making your life sweeter one bite at a time!</h2>
+                <a href="./shop.html" class="primary-btn">Our Food</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero__item set-bg" data-setbg="img/hero/hero-1.jpg">
+        <div class="container">
+          <div class="row d-flex justify-content-center">
+            <div class="col-lg-8">
+              <div class="hero__text">
+                <h2>Elegant Restaurant for Extraordinary Occasions</h2>
+                <a href="C:\Users\DELL\Downloads\cake-main (1)\cake-main\shop.html" class="primary-btn">Our Dishes</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Hero Section End -->
+
+  <!-- About Section Begin -->
+  <section class="about spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6 col-md-6">
+          <div class="about__text">
+            <div class="section-title">
+              <span>About Restaurant</span>
+              <h2>"Patilwada – Serving the essence of Maharashtra, with a royal touch!"!</h2>
+            </div>
+            <p>
+              The "Hotel Patilwada" is a Maharastrian Brand that started as a small
+              snacks business. The owner is Mr. Anil Jadhav and now it managed by Mr Vitesh Sonawane supported by a
+              staff of 10 employees.
+            </p>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-6">
+          <div class="about__bar">
+            <div class="about__bar__item">
+              <p>Food Taste</p>
+              <div id="bar1" class="barfiller">
+                <div class="tipWrap"><span class="tip"></span></div>
+                <span class="fill" data-percentage="100"></span>
+              </div>
+            </div>
+            <div class="about__bar__item">
+              <p>hygiene</p>
+              <div id="bar2" class="barfiller">
+                <div class="tipWrap"><span class="tip"></span></div>
+                <span class="fill" data-percentage="100"></span>
+              </div>
+            </div>
+            <div class="about__bar__item">
+              <p>Pure Recipes</p>
+              <div id="bar3" class="barfiller">
+                <div class="tipWrap"><span class="tip"></span></div>
+                <span class="fill" data-percentage="100"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- About Section End -->
+
+  <!-- Categories Section Begin -->
+  <div class="categories">
+    <div class="container">
+      <div class="row">
+        <div class="categories__slider owl-carousel">
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/007-masala-papad.png" width="30" height="110"></span>
+
+              <h5>Stater</h5>
+            </div>
+          </div>
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/003-curry.png" width="30" height="110"></span>
+              <h5>Main Course</h5>
+            </div>
+          </div>
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/004-pizza.png" width="40" height="110"></span>
+              <h5>Roti</h5>
+            </div>
+          </div>
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/006-rice-bowl.png" width="40" height="110"></span>
+
+              <h5>Rice</h5>
+            </div>
+          </div>
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/002-noodles.png" width="40" height="110"></span>
+              <h5>Chinese</h5>
+            </div>
+          </div>
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/005-sugar-cube.png" width="40" height="110"></span>
+              <h5>Paneer </h5>
+            </div>
+          </div>
+          <div class="categories__item">
+            <div class="categories__item__icon">
+              <span><img src="./img/001-laddoo.png" width="40" height="110"></span>
+              <h5>Dessert</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- Categories Section End -->
+
+  <!-- Product Section Begin -->
+  <section class="class spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1"
+              data-setbg="./admin/html/php/foodImages/download.jfif"
+              style="background-image: url(&quot;./admin/html/php/foodImages/download.jfif&quot;);">
+              <div class="product__label">
+                <span id="productType1">Stater</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">panner chilli</a></h6>
+              <div class="product__item__price" id="productPrice1">₹100</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1"
+              data-setbg="./Admin/html/php/foodImages/specialgravy.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/specialgravy.jpg);">
+              <div class="product__label">
+                <span id="productType1">Main Course</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Spec. Gravy</a></h6>
+              <div class="product__item__price" id="productPrice1">₹100</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1"
+              data-setbg="./Admin/html/php/foodImages/paneermasala.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/paneermasala.jpg);">
+              <div class="product__label">
+                <span id="productType1">Panner</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Panner Masala</a></h6>
+              <div class="product__item__price" id="productPrice1">₹140</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1"
+              data-setbg="./Admin/html/php/foodImages/Shevbhajimilk.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/Shevbhajimilk.jpg);">
+              <div class="product__label">
+                <span id="productType1">Main Course</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Shev Bhaji</a></h6>
+              <div class="product__item__price" id="productPrice1">₹100</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1" data-setbg="./Admin/html/php/foodImages/tanr.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/tanr.jpg);">
+              <div class="product__label">
+                <span id="productType1">Roti</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Tandoori Roti</a></h6>
+              <div class="product__item__price" id="productPrice1">₹20</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1" data-setbg="./Admin/html/php/foodImages/fri.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/fri.jpg);">
+              <div class="product__label">
+                <span id="productType1">Rice</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Fried Rice</a></h6>
+              <div class="product__item__price" id="productPrice1">₹50</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1"
+              data-setbg="./Admin/html/php/foodImages/gulabjamun.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/gulabjamun.jpg);">
+              <div class="product__label">
+                <span id="productType1">Dessert</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Gulab jamun</a></h6>
+              <div class="product__item__price" id="productPrice1">₹100</div>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 col-sm-6" id="product1" style="display: block;"
+          onclick="window,location.href=`shop.html`">
+          <div class="product__item">
+            <div class="product__item__pic set-bg" id="productImage1"
+              data-setbg="./Admin/html/php/foodImages/hongkongnoodles.jpg"
+              style="background-image: url(./Admin/html/php/foodImages/hongkongnoodles.jpg);">
+              <div class="product__label">
+                <span id="productType1">Noodles</span>
+              </div>
+            </div>
+            <div class="product__item__text">
+              <h6><a href="#" id="productName1">Haka Noodles</a></h6>
+              <div class="product__item__price" id="productPrice1">₹100</div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Product Section End -->
+
+  <!-- Class Section Begin -->
+  <!-- <section class="class spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="class__form">
+            <div class="section-title">
+              <span>Class cakes</span>
+              <h2>Made from your <br />own hands</h2>
+            </div>
+            <form action="#">
+              <input type="text" placeholder="Name">
+              <input type="text" placeholder="Phone">
+              <select>
+                <option value="">Cake Class</option>
+                <option value="">Ice Cream Class</option>
+                <option value="">Other Bakery Class</option>
+              </select>
+              <input type="text" placeholder="Type your requirements">
+              <button type="submit" class="site-btn">registration</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="class__video set-bg" data-setbg="img/class-video.jpg">
+        <a href="./cake.mp4" class="play-btn video-popup"><i class="fa fa-play"></i></a>
+      </div>
+    </div>
+  </section> -->
+  <!-- Class Section End -->
+
+  <!-- Team Section Begin -->
+  <section class="team spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7 col-md-7 col-sm-7">
+          <div class="section-title">
+            <span>
+              <h2>Our team</h2>
+            </span>
+            <!-- <h2>Our team </h2> -->
+          </div>
+        </div>
+        <div class="col-lg-5 col-md-5 col-sm-5">
+
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-3  col-md-6 col-sm-6">
+          <!-- <div class="team__item set-bg" data-setbg="img/team/team-1.jpg"> -->
+          <div class="team__item set-bg" data-setbg="img/team/chef1.jpg">
+
+            <div class="team__item__text">
+              <h6>Vitesh Sonawane</h6>
+              <span>Owner</span>
+              <div class="team__item__social">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube-play"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3  col-md-6 col-sm-6">
+          <div class="team__item set-bg" data-setbg="img/team/chef2.jpg">
+            <div class="team__item__text">
+              <h6>Sanket Khandijod</h6>
+              <span>Manager</span>
+              <div class="team__item__social">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube-play"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3  col-md-6 col-sm-6">
+          <div class="team__item set-bg" data-setbg="img/team/chef3.jpg">
+            <div class="team__item__text">
+              <h6>Satendra Maravi</h6>
+              <span>Chef</span>
+              <div class="team__item__social">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube-play"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3  col-md-6 col-sm-6">
+          <div class="team__item set-bg" data-setbg="img/team/chef4.jpg">
+            <div class="team__item__text">
+              <h6>Kiran Malgam</h6>
+              <span>Chef</span>
+              <div class="team__item__social">
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-youtube-play"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section End -->
+
+  <!-- Testimonial Section Begin -->
+  <section class="testimonial spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12 text-center">
+          <div class="section-title">
+            <span>Testimonial</span>
+            <h2>Our client say</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="testimonial__slider owl-carousel">
+          <div class="col-lg-6">
+            <div class="testimonial__item">
+              <div class="testimonial__author">
+                <div class="testimonial__author__pic">
+                  <img src="img/testimonial/ta-1.jpg" alt="" />
+                </div>
+                <div class="testimonial__author__text">
+                  <h5>
+                    <div id="txtFeedbackName1"></div>
+                  </h5>
+                  <span>
+                    <div id="txtFeedbackLocation1">york</div>
+                  </span>
+                </div>
+              </div>
+              <div class="rating" id="feedbackRating1">
+                <span class="icon_star" id="feedbackRating1Star1"></span>
+                <span class="icon_star" id="feedbackRating1Star2"></span>
+                <span class="icon_star" id="feedbackRating1Star3"></span>
+                <span class="icon_star" id="feedbackRating1Star4"></span>
+                <span class="icon_star" id="feedbackRating1Star5"></span>
+              </div>
+              <p id="txtFeedbackMsg1">
+
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testimonial__item">
+              <div class="testimonial__author">
+                <div class="testimonial__author__pic">
+                  <img src="img/testimonial/ta-1.jpg" alt="" />
+                </div>
+                <div class="testimonial__author__text">
+                  <h5>
+                    <div id="txtFeedbackName2">Kerry D.Silva</div>
+                  </h5>
+                  <span>
+                    <div id="txtFeedbackLocation2">New york</div>
+                  </span>
+                </div>
+              </div>
+              <div class="rating" id="feedbackRating2">
+                <span class="icon_star" id="feedbackRating2Star1"></span>
+                <span class="icon_star" id="feedbackRating2Star2"></span>
+                <span class="icon_star" id="feedbackRating2Star3"></span>
+                <span class="icon_star" id="feedbackRating2Star4"></span>
+                <span class="icon_star" id="feedbackRating2Star5"></span>
+              </div>
+              <p id="txtFeedbackMsg2">
+
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testimonial__item">
+              <div class="testimonial__author">
+                <div class="testimonial__author__pic">
+                  <img src="img/testimonial/ta-2.jpg" alt="" />
+                </div>
+                <div class="testimonial__author__text">
+                  <h5>
+                    <div id="txtFeedbackName3"></div>
+                  </h5>
+                  <span>
+                    <div id="txtFeedbackLocation3"></div>
+                  </span>
+                </div>
+              </div>
+              <div class="rating" id="feedbackRating3">
+                <span class="icon_star" id="feedbackRating3Star1"></span>
+                <span class="icon_star" id="feedbackRating3Star2"></span>
+                <span class="icon_star" id="feedbackRating3Star3"></span>
+                <span class="icon_star" id="feedbackRating3Star4"></span>
+                <span class="icon_star" id="feedbackRating3Star5"></span>
+              </div>
+              <p id="txtFeedbackMsg3">
+
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testimonial__item">
+              <div class="testimonial__author">
+                <div class="testimonial__author__pic">
+                  <img src="img/testimonial/ta-2.jpg" alt="" />
+                </div>
+                <div class="testimonial__author__text">
+                  <h5>
+                    <div id="txtFeedbackName4"></div>
+                  </h5>
+                  <span>
+                    <div id="txtFeedbackLocation4"></div>
+                  </span>
+                </div>
+              </div>
+              <div class="rating" id="feedbackRating4">
+                <span class="icon_star" id="feedbackRating4Star1"></span>
+                <span class="icon_star" id="feedbackRating4Star2"></span>
+                <span class="icon_star" id="feedbackRating4Star3"></span>
+                <span class="icon_star" id="feedbackRating4Star4"></span>
+                <span class="icon_star" id="feedbackRating4Star5"></span>
+              </div>
+              <p id="txtFeedbackMsg4">
+
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testimonial__item">
+              <div class="testimonial__author">
+                <div class="testimonial__author__pic">
+                  <img src="img/testimonial/ta-2.jpg" alt="" />
+                </div>
+                <div class="testimonial__author__text">
+                  <h5>
+                    <div id="txtFeedbackName5"></div>
+                  </h5>
+                  <span>
+                    <div id="txtFeedbackLocation5"></div>
+                  </span>
+                </div>
+              </div>
+              <div class="rating" id="feedbackRating5">
+                <span class="icon_star" id="feedbackRating5Star1"></span>
+                <span class="icon_star" id="feedbackRating5Star2"></span>
+                <span class="icon_star" id="feedbackRating5Star3"></span>
+                <span class="icon_star" id="feedbackRating5Star4"></span>
+                <span class="icon_star" id="feedbackRating5Star5"></span>
+              </div>
+              <p id="txtFeedbackMsg5">
+
+              </p>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="testimonial__item">
+              <div class="testimonial__author">
+                <div class="testimonial__author__pic">
+                  <img src="img/testimonial/ta-2.jpg" alt="" />
+                </div>
+                <div class="testimonial__author__text">
+                  <h5>
+                    <div id="txtFeedbackName6"></div>
+                  </h5>
+                  <span>
+                    <div id="txtFeedbackLocation6"></div>
+                  </span>
+                </div>
+              </div>
+              <div class="rating" id="feedbackRating6">
+                <span class="icon_star" id="feedbackRating6Star1"></span>
+                <span class="icon_star" id="feedbackRating6Star2"></span>
+                <span class="icon_star" id="feedbackRating6Star3"></span>
+                <span class="icon_star" id="feedbackRating6Star4"></span>
+                <span class="icon_star" id="feedbackRating6Star5"></span>
+              </div>
+              <p id="txtFeedbackMsg6">
+
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Testimonial Section End -->
+
+  <!-- Instagram Section Begin -->
+  <section class="instagram spad">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 p-0">
+          <div class="instagram__text">
+            <div class="section-title">
+              <span>Follow us on instagram</span>
+              <h2>Sweet moments are saved as memories.</h2>
+            </div>
+            <h5>
+              <i class="fa fa-instagram"></i><a
+                href="https://www.instagram.com/patilwada_hotel_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                class="aHrefLink" style="text-decoration: none">
+                @HotelPatilwada</a>
+            </h5>
+          </div>
+        </div>
+        <div class="col-lg-8">
+          <div class="row">
+            <div class="col-lg-4 col-md-4 col-sm-4 col-6">
+              <div class="instagram__pic">
+                <img src="./Admin/html/php/foodImages/paneermasala.jpg" alt="" />
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-4 col-6">
+              <div class="instagram__pic middle__pic">
+                <img src="./Admin/html/php/foodImages/PannerChilliDry.jpg" alt="" />
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-4 col-6">
+              <div class="instagram__pic">
+                <img src="./Admin/html/php/foodImages/tanr.jpg" alt="" />
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-4 col-6">
+              <div class="instagram__pic">
+                <img src="./Admin/html/php/foodImages/gulabjamun.jpg" alt="" />
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-4 col-6">
+              <div class="instagram__pic middle__pic">
+                <img src="./Admin/html/php/foodImages/paneerkolhapuri.jpg" alt="" />
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-4 col-sm-4 col-6">
+              <div class="instagram__pic">
+                <img src="./Admin/html/php/foodImages/Shevbhajimilk.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Instagram Section End -->
+
+  <!-- Map Begin -->
+  <div class="map">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-7">
+          <div class="map__inner">
+            <h6>Hotel Patilwada</h6>
+            <ul>
+              <a href="https://maps.app.goo.gl/EsjyZPFyf6GHjEiq6">
+                <li>
+                  Near Nashik-Sambhajinagar Highway Bharwas Tal Niphad Dist Nashik
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/patilwada_hotel_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">Hotel
+                    Patilwada</a>
+                </li>
+                <li>+91 77568 71783</li>
+              </a>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="map__iframe">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1873.8237952735183!2d74.28903770451647!3d20.065198545797895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdc343f30ba5201%3A0xd6db547535df6492!2sHotel%20Patilwada!5e0!3m2!1sen!2sin!4v1742138605988!5m2!1sen!2sin"
+        height="300" style="border: 0" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+    </div>
+  </div>
+  <!-- Map End -->
+
+  <!-- Footer Section Begin -->
+  <footer class="footer set-bg" data-setbg="img/footer-bg.jpg">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 col-sm-6">
+          <div class="footer__widget">
+            <h6>WORKING HOURS</h6>
+            <ul>
+              <li>Monday - Friday: 08:00 am – 08:30 pm</li>
+              <li>Saturday: 10:00 am – 16:30 pm</li>
+              <li>Sunday: 10:00 am – 16:30 pm</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-6">
+          <div class="footer__about">
+            <div class="footer__logo">
+              <a href="#"><img src="./img/logo.png" alt="" /></a>
+            </div>
+            <p>
+              Celebrate your every "HAPPY MOMENTS" with us..
+
+
+            </p>
+            <div class="footer__social">
+              <a href="#"><i class="fa fa-facebook"></i></a>
+              <a href="#"><i class="fa fa-twitter"></i></a>
+              <a href="#"><i class="fa fa-instagram"></i></a>
+              <a href="#"><i class="fa fa-youtube-play"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-6">
+          <div class="footer__newslatter">
+            <h6>Subscribe</h6>
+            <p>Get latest updates and offers.</p>
+            <form>
+              <input type="text" placeholder="Mobile Number" id="txtSubscribeMobno" />
+              <button type="submit"><i class="fa fa-send-o" onclick="getNumber();"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-7">
+            <p class="copyright__text text-white">
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+              Copyright &copy;
+              <script>
+                document.write(new Date().getFullYear());
+              </script>
+              All rights reserved | This template is made with
+              <i class="fa fa-heart" aria-hidden="true"></i> by
+              <a href="" target="_blank">Siddhesh Sonawane</a>
+              <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+            </p>
+          </div>
+          <div class="col-lg-5">
+            <div class="copyright__widget">
+              <ul>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li>
+                  <a href="https://maps.app.goo.gl/5uHK2V5ZfYhWfw3X7">Site Map</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer Section End -->
+
+  <!-- Search Begin -->
+  <div class="search-model">
+    <div class="h-100 d-flex align-items-center justify-content-center">
+      <div class="search-close-switch">+</div>
+      <form class="search-model-form">
+        <input type="text" id="search-input" placeholder="Search here....." />
+      </form>
+    </div>
+  </div>
+  <!-- Search End -->
+
+  <button onclick="topFunction();" id="myBtn" title="Go to top"><i class="fa fa-chevron-up"
+      aria-hidden="true"></i></button>
+
+  <script>
+    // Get the button
+    let mybutton = document.getElementById("myBtn");
+
+    // When the user scrolls down 20px from the top of the document, show the button
+    window.onscroll = function () { scrollFunction() };
+
+    function scrollFunction() {
+      if (document.body.scrollTop > 1000 || document.documentElement.scrollTop > 1000) {
+        mybutton.style.display = "block";
+      } else {
+        mybutton.style.display = "none";
+      }
+    }
+
+    // When the user clicks on the button, scroll to the top of the document
+    function topFunction() {
+      // document.body.scrollTop = 0;
+      // document.documentElement.scrollTop = 0;
+      $('html,body').animate({ scrollTop: 0 }, 1000);
+    }
+  </script>
+
+  <!-- Js Plugins -->
+  <script src="js/jquery-3.3.1.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.nice-select.min.js"></script>
+  <script src="js/jquery.barfiller.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/jquery.slicknav.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.nicescroll.min.js"></script>
+  <script src="js/main.js"></script>
+
+  <script src="js/sendDataToDatabase.js"></script>
+  <script src="js/DisplayFeedback.js"></script>
+  <script src="js/DisplayTotal.js"></script>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<?php
+$mysqli1 = new mysqli("localhost", "root","", "bakery");
+
+
+$moNo;
+$name;
+$contactMsg;
+
+$id;
+
+
+if($mysqli1->connect_error) {
+  exit('Could not connect');
+}
+
+$sql = "SELECT * FROM tblcontact ORDER BY id DESC LIMIT 10";
+
+$stmt = $mysqli1->prepare($sql);
+
+$stmt->execute();
+$stmt->store_result();
+$stmt->bind_result($id, $name, $moNo, $contactMsg);
+ $stmt->execute();
+
+
+
+$i=0;
+
+while($stmt->fetch())
+{
+    $i++;
+
+echo '    <tr> ';
+echo '                  <td class="border-bottom-0"> ';
+echo '                    <h6 class="fw-semibold mb-0">' . $i . '</h6>';
+echo '                  </td>';
+echo '                  <td class="border-bottom-0">';
+echo '                    <h6 class="fw-semibold mb-1"> ' . $name . ' </h6>';
+ echo '                   <span class="fw-normal"><a href="tel:+91' . $moNo . '"> ' . $moNo . '</a></span>';
+echo '                  </td>';
+echo '                  <td class="border-bottom-0">';
+echo '                    <p class="mb-0 fw-normal">' . $contactMsg . '</p>';
+echo '                  </td>';
+
+echo '                </tr>';
+
+}
+
+
+
+$stmt->close();
+
+?>

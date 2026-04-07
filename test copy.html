@@ -1,0 +1,1323 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Display</title>
+    <style>
+        /* Add your custom CSS styling here, or use your existing CSS */
+        .product__item {
+            border: 1px solid #ddd;
+            padding: 10px;
+            border-radius: 8px;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .product__item__pic {
+            width: 100%;
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .product__label {
+            background-color: #ff6347;
+            color: white;
+            padding: 5px 10px;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .product__item__text {
+            padding: 15px;
+        }
+
+        .product__item__price {
+            color: #e74c3c;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .cart_add {
+            margin-top: 10px;
+        }
+
+        .cart_add a {
+            background-color: #3498db;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+            border-radius: 4px;
+        }
+
+        .cart_add a:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 style="text-align:center; margin-bottom: 40px;">Product Display - 60 Products</h1>
+        <div class="row" id="productGrid">
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product1">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage1"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType1">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName1">PALE YELLOW SWEET 1</a></h6>
+                        <div class="product__item__price" id="productPrice1">₹ 534.14</div>
+                        <div class="cart_add">
+                            <label for="quantity1" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity1" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder1" onclick="orderProduct(1)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product2">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage2"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType2">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName2">PALE YELLOW SWEET 2</a></h6>
+                        <div class="product__item__price" id="productPrice2">₹ 538.36</div>
+                        <div class="cart_add">
+                            <label for="quantity2" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity2" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder2" onclick="orderProduct(2)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product3">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage3"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType3">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName3">PALE YELLOW SWEET 3</a></h6>
+                        <div class="product__item__price" id="productPrice3">₹ 191.75</div>
+                        <div class="cart_add">
+                            <label for="quantity3" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity3" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder3" onclick="orderProduct(3)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product4">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage4"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType4">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName4">PALE YELLOW SWEET 4</a></h6>
+                        <div class="product__item__price" id="productPrice4">₹ 446.63</div>
+                        <div class="cart_add">
+                            <label for="quantity4" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity4" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder4" onclick="orderProduct(4)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product5">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage5"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType5">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName5">PALE YELLOW SWEET 5</a></h6>
+                        <div class="product__item__price" id="productPrice5">₹ 364.85</div>
+                        <div class="cart_add">
+                            <label for="quantity5" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity5" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder5" onclick="orderProduct(5)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product6">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage6"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType6">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName6">PALE YELLOW SWEET 6</a></h6>
+                        <div class="product__item__price" id="productPrice6">₹ 492.93</div>
+                        <div class="cart_add">
+                            <label for="quantity6" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity6" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder6" onclick="orderProduct(6)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product7">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage7"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType7">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName7">PALE YELLOW SWEET 7</a></h6>
+                        <div class="product__item__price" id="productPrice7">₹ 128.50</div>
+                        <div class="cart_add">
+                            <label for="quantity7" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity7" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder7" onclick="orderProduct(7)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product8">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage8"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType8">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName8">PALE YELLOW SWEET 8</a></h6>
+                        <div class="product__item__price" id="productPrice8">₹ 315.94</div>
+                        <div class="cart_add">
+                            <label for="quantity8" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity8" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder8" onclick="orderProduct(8)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product9">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage9"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType9">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName9">PALE YELLOW SWEET 9</a></h6>
+                        <div class="product__item__price" id="productPrice9">₹ 188.70</div>
+                        <div class="cart_add">
+                            <label for="quantity9" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity9" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder9" onclick="orderProduct(9)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product10">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage10"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType10">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName10">PALE YELLOW SWEET 10</a></h6>
+                        <div class="product__item__price" id="productPrice10">₹ 138.53</div>
+                        <div class="cart_add">
+                            <label for="quantity10" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity10" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder10" onclick="orderProduct(10)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product11">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage11"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType11">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName11">PALE YELLOW SWEET 11</a></h6>
+                        <div class="product__item__price" id="productPrice11">₹ 178.59</div>
+                        <div class="cart_add">
+                            <label for="quantity11" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity11" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder11" onclick="orderProduct(11)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product12">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage12"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType12">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName12">PALE YELLOW SWEET 12</a></h6>
+                        <div class="product__item__price" id="productPrice12">₹ 389.25</div>
+                        <div class="cart_add">
+                            <label for="quantity12" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity12" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder12" onclick="orderProduct(12)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product13">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage13"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType13">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName13">PALE YELLOW SWEET 13</a></h6>
+                        <div class="product__item__price" id="productPrice13">₹ 434.91</div>
+                        <div class="cart_add">
+                            <label for="quantity13" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity13" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder13" onclick="orderProduct(13)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product14">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage14"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType14">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName14">PALE YELLOW SWEET 14</a></h6>
+                        <div class="product__item__price" id="productPrice14">₹ 501.15</div>
+                        <div class="cart_add">
+                            <label for="quantity14" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity14" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder14" onclick="orderProduct(14)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product15">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage15"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType15">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName15">PALE YELLOW SWEET 15</a></h6>
+                        <div class="product__item__price" id="productPrice15">₹ 509.66</div>
+                        <div class="cart_add">
+                            <label for="quantity15" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity15" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder15" onclick="orderProduct(15)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product16">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage16"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType16">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName16">PALE YELLOW SWEET 16</a></h6>
+                        <div class="product__item__price" id="productPrice16">₹ 116.07</div>
+                        <div class="cart_add">
+                            <label for="quantity16" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity16" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder16" onclick="orderProduct(16)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product17">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage17"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType17">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName17">PALE YELLOW SWEET 17</a></h6>
+                        <div class="product__item__price" id="productPrice17">₹ 366.98</div>
+                        <div class="cart_add">
+                            <label for="quantity17" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity17" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder17" onclick="orderProduct(17)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product18">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage18"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType18">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName18">PALE YELLOW SWEET 18</a></h6>
+                        <div class="product__item__price" id="productPrice18">₹ 335.86</div>
+                        <div class="cart_add">
+                            <label for="quantity18" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity18" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder18" onclick="orderProduct(18)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product19">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage19"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType19">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName19">PALE YELLOW SWEET 19</a></h6>
+                        <div class="product__item__price" id="productPrice19">₹ 457.37</div>
+                        <div class="cart_add">
+                            <label for="quantity19" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity19" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder19" onclick="orderProduct(19)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product20">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage20"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType20">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName20">PALE YELLOW SWEET 20</a></h6>
+                        <div class="product__item__price" id="productPrice20">₹ 219.73</div>
+                        <div class="cart_add">
+                            <label for="quantity20" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity20" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder20" onclick="orderProduct(20)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product21">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage21"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType21">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName21">PALE YELLOW SWEET 21</a></h6>
+                        <div class="product__item__price" id="productPrice21">₹ 562.86</div>
+                        <div class="cart_add">
+                            <label for="quantity21" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity21" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder21" onclick="orderProduct(21)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product22">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage22"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType22">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName22">PALE YELLOW SWEET 22</a></h6>
+                        <div class="product__item__price" id="productPrice22">₹ 160.23</div>
+                        <div class="cart_add">
+                            <label for="quantity22" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity22" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder22" onclick="orderProduct(22)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product23">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage23"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType23">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName23">PALE YELLOW SWEET 23</a></h6>
+                        <div class="product__item__price" id="productPrice23">₹ 182.00</div>
+                        <div class="cart_add">
+                            <label for="quantity23" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity23" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder23" onclick="orderProduct(23)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product24">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage24"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType24">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName24">PALE YELLOW SWEET 24</a></h6>
+                        <div class="product__item__price" id="productPrice24">₹ 585.60</div>
+                        <div class="cart_add">
+                            <label for="quantity24" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity24" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder24" onclick="orderProduct(24)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product25">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage25"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType25">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName25">PALE YELLOW SWEET 25</a></h6>
+                        <div class="product__item__price" id="productPrice25">₹ 190.22</div>
+                        <div class="cart_add">
+                            <label for="quantity25" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity25" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder25" onclick="orderProduct(25)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product26">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage26"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType26">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName26">PALE YELLOW SWEET 26</a></h6>
+                        <div class="product__item__price" id="productPrice26">₹ 158.08</div>
+                        <div class="cart_add">
+                            <label for="quantity26" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity26" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder26" onclick="orderProduct(26)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product27">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage27"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType27">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName27">PALE YELLOW SWEET 27</a></h6>
+                        <div class="product__item__price" id="productPrice27">₹ 140.58</div>
+                        <div class="cart_add">
+                            <label for="quantity27" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity27" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder27" onclick="orderProduct(27)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product28">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage28"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType28">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName28">PALE YELLOW SWEET 28</a></h6>
+                        <div class="product__item__price" id="productPrice28">₹ 579.49</div>
+                        <div class="cart_add">
+                            <label for="quantity28" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity28" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder28" onclick="orderProduct(28)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product29">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage29"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType29">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName29">PALE YELLOW SWEET 29</a></h6>
+                        <div class="product__item__price" id="productPrice29">₹ 187.26</div>
+                        <div class="cart_add">
+                            <label for="quantity29" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity29" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder29" onclick="orderProduct(29)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product30">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage30"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType30">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName30">PALE YELLOW SWEET 30</a></h6>
+                        <div class="product__item__price" id="productPrice30">₹ 555.33</div>
+                        <div class="cart_add">
+                            <label for="quantity30" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity30" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder30" onclick="orderProduct(30)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product31">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage31"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType31">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName31">PALE YELLOW SWEET 31</a></h6>
+                        <div class="product__item__price" id="productPrice31">₹ 166.80</div>
+                        <div class="cart_add">
+                            <label for="quantity31" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity31" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder31" onclick="orderProduct(31)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product32">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage32"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType32">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName32">PALE YELLOW SWEET 32</a></h6>
+                        <div class="product__item__price" id="productPrice32">₹ 198.93</div>
+                        <div class="cart_add">
+                            <label for="quantity32" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity32" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder32" onclick="orderProduct(32)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product33">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage33"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType33">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName33">PALE YELLOW SWEET 33</a></h6>
+                        <div class="product__item__price" id="productPrice33">₹ 274.13</div>
+                        <div class="cart_add">
+                            <label for="quantity33" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity33" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder33" onclick="orderProduct(33)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product34">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage34"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType34">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName34">PALE YELLOW SWEET 34</a></h6>
+                        <div class="product__item__price" id="productPrice34">₹ 131.13</div>
+                        <div class="cart_add">
+                            <label for="quantity34" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity34" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder34" onclick="orderProduct(34)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product35">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage35"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType35">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName35">PALE YELLOW SWEET 35</a></h6>
+                        <div class="product__item__price" id="productPrice35">₹ 466.72</div>
+                        <div class="cart_add">
+                            <label for="quantity35" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity35" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder35" onclick="orderProduct(35)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product36">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage36"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType36">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName36">PALE YELLOW SWEET 36</a></h6>
+                        <div class="product__item__price" id="productPrice36">₹ 535.34</div>
+                        <div class="cart_add">
+                            <label for="quantity36" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity36" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder36" onclick="orderProduct(36)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product37">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage37"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType37">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName37">PALE YELLOW SWEET 37</a></h6>
+                        <div class="product__item__price" id="productPrice37">₹ 180.20</div>
+                        <div class="cart_add">
+                            <label for="quantity37" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity37" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder37" onclick="orderProduct(37)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product38">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage38"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType38">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName38">PALE YELLOW SWEET 38</a></h6>
+                        <div class="product__item__price" id="productPrice38">₹ 109.72</div>
+                        <div class="cart_add">
+                            <label for="quantity38" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity38" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder38" onclick="orderProduct(38)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product39">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage39"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType39">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName39">PALE YELLOW SWEET 39</a></h6>
+                        <div class="product__item__price" id="productPrice39">₹ 434.05</div>
+                        <div class="cart_add">
+                            <label for="quantity39" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity39" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder39" onclick="orderProduct(39)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product40">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage40"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType40">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName40">PALE YELLOW SWEET 40</a></h6>
+                        <div class="product__item__price" id="productPrice40">₹ 549.02</div>
+                        <div class="cart_add">
+                            <label for="quantity40" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity40" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder40" onclick="orderProduct(40)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product41">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage41"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType41">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName41">PALE YELLOW SWEET 41</a></h6>
+                        <div class="product__item__price" id="productPrice41">₹ 314.76</div>
+                        <div class="cart_add">
+                            <label for="quantity41" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity41" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder41" onclick="orderProduct(41)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product42">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage42"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType42">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName42">PALE YELLOW SWEET 42</a></h6>
+                        <div class="product__item__price" id="productPrice42">₹ 163.58</div>
+                        <div class="cart_add">
+                            <label for="quantity42" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity42" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder42" onclick="orderProduct(42)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product43">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage43"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType43">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName43">PALE YELLOW SWEET 43</a></h6>
+                        <div class="product__item__price" id="productPrice43">₹ 524.32</div>
+                        <div class="cart_add">
+                            <label for="quantity43" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity43" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder43" onclick="orderProduct(43)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product44">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage44"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType44">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName44">PALE YELLOW SWEET 44</a></h6>
+                        <div class="product__item__price" id="productPrice44">₹ 237.61</div>
+                        <div class="cart_add">
+                            <label for="quantity44" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity44" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder44" onclick="orderProduct(44)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product45">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage45"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType45">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName45">PALE YELLOW SWEET 45</a></h6>
+                        <div class="product__item__price" id="productPrice45">₹ 528.93</div>
+                        <div class="cart_add">
+                            <label for="quantity45" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity45" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder45" onclick="orderProduct(45)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product46">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage46"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType46">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName46">PALE YELLOW SWEET 46</a></h6>
+                        <div class="product__item__price" id="productPrice46">₹ 204.81</div>
+                        <div class="cart_add">
+                            <label for="quantity46" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity46" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder46" onclick="orderProduct(46)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product47">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage47"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType47">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName47">PALE YELLOW SWEET 47</a></h6>
+                        <div class="product__item__price" id="productPrice47">₹ 557.75</div>
+                        <div class="cart_add">
+                            <label for="quantity47" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity47" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder47" onclick="orderProduct(47)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product48">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage48"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType48">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName48">PALE YELLOW SWEET 48</a></h6>
+                        <div class="product__item__price" id="productPrice48">₹ 488.76</div>
+                        <div class="cart_add">
+                            <label for="quantity48" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity48" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder48" onclick="orderProduct(48)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product49">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage49"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType49">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName49">PALE YELLOW SWEET 49</a></h6>
+                        <div class="product__item__price" id="productPrice49">₹ 112.75</div>
+                        <div class="cart_add">
+                            <label for="quantity49" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity49" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder49" onclick="orderProduct(49)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product50">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage50"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType50">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName50">PALE YELLOW SWEET 50</a></h6>
+                        <div class="product__item__price" id="productPrice50">₹ 506.89</div>
+                        <div class="cart_add">
+                            <label for="quantity50" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity50" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder50" onclick="orderProduct(50)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product51">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage51"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType51">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName51">PALE YELLOW SWEET 51</a></h6>
+                        <div class="product__item__price" id="productPrice51">₹ 573.66</div>
+                        <div class="cart_add">
+                            <label for="quantity51" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity51" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder51" onclick="orderProduct(51)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product52">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage52"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType52">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName52">PALE YELLOW SWEET 52</a></h6>
+                        <div class="product__item__price" id="productPrice52">₹ 422.70</div>
+                        <div class="cart_add">
+                            <label for="quantity52" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity52" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder52" onclick="orderProduct(52)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product53">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage53"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType53">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName53">PALE YELLOW SWEET 53</a></h6>
+                        <div class="product__item__price" id="productPrice53">₹ 220.75</div>
+                        <div class="cart_add">
+                            <label for="quantity53" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity53" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder53" onclick="orderProduct(53)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product54">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage54"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType54">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName54">PALE YELLOW SWEET 54</a></h6>
+                        <div class="product__item__price" id="productPrice54">₹ 340.73</div>
+                        <div class="cart_add">
+                            <label for="quantity54" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity54" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder54" onclick="orderProduct(54)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product55">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage55"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType55">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName55">PALE YELLOW SWEET 55</a></h6>
+                        <div class="product__item__price" id="productPrice55">₹ 287.82</div>
+                        <div class="cart_add">
+                            <label for="quantity55" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity55" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder55" onclick="orderProduct(55)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product56">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage56"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType56">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName56">PALE YELLOW SWEET 56</a></h6>
+                        <div class="product__item__price" id="productPrice56">₹ 545.56</div>
+                        <div class="cart_add">
+                            <label for="quantity56" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity56" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder56" onclick="orderProduct(56)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product57">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage57"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType57">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName57">PALE YELLOW SWEET 57</a></h6>
+                        <div class="product__item__price" id="productPrice57">₹ 136.53</div>
+                        <div class="cart_add">
+                            <label for="quantity57" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity57" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder57" onclick="orderProduct(57)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product58">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage58"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType58">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName58">PALE YELLOW SWEET 58</a></h6>
+                        <div class="product__item__price" id="productPrice58">₹ 406.21</div>
+                        <div class="cart_add">
+                            <label for="quantity58" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity58" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder58" onclick="orderProduct(58)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product59">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage59"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType59">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName59">PALE YELLOW SWEET 59</a></h6>
+                        <div class="product__item__price" id="productPrice59">₹ 176.37</div>
+                        <div class="cart_add">
+                            <label for="quantity59" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity59" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder59" onclick="orderProduct(59)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-sm-6" id="product60">
+                <div class="product__item">
+                    <div class="product__item__pic set-bg" id="productImage60"
+                        data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                        <div class="product__label">
+                            <span id="productType60">Cupcake</span>
+                        </div>
+                    </div>
+                    <div class="product__item__text">
+                        <h6><a href="#" id="productName60">PALE YELLOW SWEET 60</a></h6>
+                        <div class="product__item__price" id="productPrice60">₹ 138.35</div>
+                        <div class="cart_add">
+                            <label for="quantity60" style="font-weight: bold;">Quantity:</label>
+                            <input type="number" id="quantity60" name="quantity" value="1" min="1" max="10" step="1">
+                            <a id="productOrder60" onclick="orderProduct(60)">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Function to generate product cards using innerHTML
+        function generateProductCards() {
+            let productGrid = document.getElementById('productGrid');
+            let productHTML = '';
+
+            for (let i = 1; i <= 60; i++) {
+                // Create HTML for each product
+                productHTML += `
+                    <div class="col-lg-3 col-md-6 col-sm-6" id="product${i}">
+                        <div class="product__item">
+                            <div class="product__item__pic set-bg" id="productImage${i}"
+                                data-setbg="./Admin/html/php/foodImages/aquatic.jpg">
+                                <div class="product__label">
+                                    <span id="productType${i}">Cupcake</span>
+                                </div>
+                            </div>
+                            <div class="product__item__text">
+                                <h6><a href="#" id="productName${i}">PALE YELLOW SWEET ${i}</a></h6>
+                                <div class="product__item__price" id="productPrice${i}">₹ ${(Math.random() * 500 + 100).toFixed(2)}</div>
+                                <div class="cart_add">
+                                    <label for="quantity${i}" style="font-weight: bold;">Quantity:</label>
+                                    <input type="number" id="quantity${i}" name="quantity" value="1" min="1" max="10" step="1" />
+                                    <a id="productOrder${i}" onclick="orderProduct(id)">Add to cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            // Set the innerHTML of the product grid
+            productGrid.innerHTML = productHTML;
+        }
+
+        // Function to handle adding a product to the cart (for demonstration)
+        function orderProduct(productId) {
+            let quantity = document.getElementById('quantity' + productId).value;
+            let productName = document.getElementById('productName' + productId).textContent;
+            let productPrice = document.getElementById('productPrice' + productId).textContent;
+            alert(`Added ${quantity} of ${productName} (${productPrice}) to the cart.`);
+        }
+
+        // Call the function to generate the products when the page loads
+        window.onload = generateProductCards;
+    </script>
+
+
+
+</body>
+
+</html>

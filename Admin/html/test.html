@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Billing | Admin | Hotel Patilwada...</title>
+    <link rel="shortcut icon" type="image/png" href="../assets/images/logos/logo.png" />
+    <link rel="stylesheet" href="../assets/css/styles.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <style>
+        .btnn {
+            height: 35px;
+            width: 35px;
+            padding: 5px;
+            color: white;
+        }
+    </style>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+        }
+
+        .header {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .hotel-info {
+            text-align: center;
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .bill-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .bill-table th,
+        .bill-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+
+        .bill-table th {
+            background-color: #f2f2f2;
+        }
+
+        .total {
+            font-size: 18px;
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .print-btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .print-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+
+
+</head>
+
+<body onload="displayOrderForBill()">
+    <!--  Body Wrapper -->
+    <div class="page-wrapper" id="main-wrapper" data-layout="vertical" data-navbarbg="skin6" data-sidebartype="full"
+        data-sidebar-position="fixed" data-header-position="fixed">
+        <!-- Sidebar Start -->
+        <aside class="left-sidebar">
+            <!-- Sidebar scroll-->
+            <div>
+                <div class="brand-logo d-flex align-items-center justify-content-between">
+                    <a href="./index.html" class="text-nowrap logo-img">
+                        <img src="../../img/logo.png" width="180" alt="" />
+                    </a>
+                    <div class="close-btn d-xl-none d-block sidebartoggler cursor-pointer" id="sidebarCollapse">
+                        <i class="ti ti-x fs-8"></i>
+                    </div>
+                </div>
+                <!-- Sidebar navigation-->
+                <nav class="sidebar-nav scroll-sidebar" data-simplebar="">
+                    <ul id="sidebarnav">
+                        <li class="nav-small-cap">
+                            <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+                            <span class="hide-menu">Home</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./dashboard.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-layout-dashboard"></i>
+                                </span>
+                                <span class="hide-menu">Dashboard</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-small-cap">
+                            <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+                            <span class="hide-menu">ORDERS</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./list.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-shopping-cart-plus"></i>
+                                </span>
+                                <span class="hide-menu">List</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-small-cap">
+                            <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+                            <span class="hide-menu">PRODUCTS</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./showAll.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-article"></i>
+                                </span>
+                                <span class="hide-menu">Show All</span>
+                            </a>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./addNew.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-pencil-plus"></i>
+                                </span>
+                                <span class="hide-menu">Add New</span>
+                            </a>
+                        </li>
+
+
+                        <li class="nav-small-cap">
+                            <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+                            <span class="hide-menu">Connections</span>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./reviews.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-star"></i>
+                                </span>
+                                <span class="hide-menu">Reviews</span>
+                            </a>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./messege.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-message-share"></i>
+                                </span>
+                                <span class="hide-menu">Messeges</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-small-cap">
+                            <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+                            <span class="hide-menu">AUTHENTICATION</span>
+                        </li>
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="./logout.html" aria-expanded="false">
+                                <span>
+                                    <i class="ti ti-logout"></i>
+                                </span>
+                                <span class="hide-menu">Logout</span>
+                            </a>
+                        </li>
+                        <!--SideBar Ends-->
+                        <!-- <li class="nav-small-cap">
+                      <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+                      <span class="hide-menu">EXTRA</span>
+                    </li>
+                    <li class="sidebar-item">
+                      <a class="sidebar-link" href="./icon-tabler.html" aria-expanded="false">
+                        <span>
+                          <i class="ti ti-mood-happy"></i>
+                        </span>
+                        <span class="hide-menu">Icons</span>
+                      </a>
+                    </li>
+                    <li class="sidebar-item">
+                      <a class="sidebar-link" href="./sample-page.html" aria-expanded="false">
+                        <span>
+                          <i class="ti ti-aperture"></i>
+                        </span>
+                        <span class="hide-menu">Sample Page</span>
+                      </a>
+                    </li> -->
+                    </ul>
+                    <!-- <div class="unlimited-access hide-menu bg-light-primary position-relative mb-7 mt-5 rounded">
+                    <div class="d-flex">
+                      <div class="unlimited-access-title me-3">
+                        <h6 class="fw-semibold fs-4 mb-6 text-dark w-85">Upgrade to pro</h6>
+                        <a href="https://adminmart.com/product/modernize-bootstrap-5-admin-template/" target="_blank" class="btn btn-primary fs-2 fw-semibold lh-sm">Buy Pro</a>
+                      </div>
+                      <div class="unlimited-access-img">
+                        <img src="../assets/images/backgrounds/rocket.png" alt="" class="img-fluid">
+                      </div>
+                    </div>
+                  </div> -->
+                </nav>
+                <!-- End Sidebar navigation -->
+            </div>
+            <!-- End Sidebar scroll-->
+        </aside>
+        <!--  Sidebar End -->
+        <!--  Main wrapper -->
+        <div class="container">
+            <div class="header">
+                <h1>Hotel Patilwada </h1>
+            </div>
+            <div class="hotel-info">
+                <p>Hotel Patilwada</p>
+                <p>123 Gourmet Ave, Food City, Country</p>
+            </div>
+
+            <table class="bill-table" id="table">
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th>Quantity</th>
+                        <th>Price</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- <tr>
+                        <td>Breakfast - Pancakes with Syrup</td>
+                        <td>2</td>
+                        <td>$12.00</td>
+                        <td>$24.00</td>
+                    </tr>
+                    <tr>
+                        <td>Lunch - Grilled Chicken Salad</td>
+                        <td>1</td>
+                        <td>$18.50</td>
+                        <td>$18.50</td>
+                    </tr>
+                    <tr>
+                        <td>Dinner - Spaghetti Bolognese</td>
+                        <td>1</td>
+                        <td>$22.00</td>
+                        <td>$22.00</td>
+                    </tr>
+                    <tr>
+                        <td>Drink - Fresh Orange Juice</td>
+                        <td>3</td>
+                        <td>$5.00</td>
+                        <td>$15.00</td>
+                    </tr>
+                    <tr>
+                        <td>Drink - Coffee</td>
+                        <td>1</td>
+                        <td>$3.50</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <td>Service Charge (10%)</td>
+                        <td></td>
+                        <td></td>
+                        <td>$6.10</td>
+                    </tr>
+                    <tr>
+                        <td>Tax (5%)</td>
+                        <td></td>
+                        <td></td>
+                        <td>$3.75</td>
+                    </tr>
+                    <tr>-->
+                    <th>Total</th>
+                    <th></th>
+                    <th></th>
+                    <th id="total">$93.85</th>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button class="print-btn" onclick="printTbl(this)">Print Bill</button>
+
+            <div class="footer">
+                <p>If you have any questions, please contact us at: info@hotelpatilwada.com</p>
+            </div>
+        </div>
+    </div>
+
+    </div>
+    </div>
+    <script src="../assets/libs/jquery/dist/jquery.min.js"></script>
+    <script src="../assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/sidebarmenu.js"></script>
+    <script src="../assets/js/app.min.js"></script>
+    <script src="../assets/libs/simplebar/dist/simplebar.js"></script>
+    <script src="./js/displayOrderForBill.js"></script>
+
+</body>
+
+</html>
